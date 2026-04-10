@@ -49,8 +49,8 @@ Movie Link: [title](https://www.youtube.com/watch?v=CZOh8yvC-Ig)
 - Timeless cultural impact  
 
 # Famous Quote
-> *"Pulis nga! Ganpanan mo ang pag ka pulis mo! itong kapatid mo ang bantayan mo sa pangongotong pananakot at pang gugulpi sa mga taong taga rito! at sinasangkanan ang pag ka pulis mo!:angry:"*  
-(*You’re a policeman! Fulfill your duty as a policeman! Watch over your brother, who is extorting, threatening, and beating the people here! And you are being accused of abusing your position as a policeman!:angry:*)
+> "*Pulis nga! Ganpanan mo ang pag ka pulis mo! itong kapatid mo ang bantayan mo sa pangongotong pananakot at pang gugulpi sa mga taong taga rito! at sinasangkanan ang pag ka pulis mo!* :angry: "  
+(You’re a policeman! Fulfill your duty as a policeman! Watch over your brother, who is extorting, threatening, and beating the people here! And you are being accused of abusing your position as a policeman! :angry: )
 
 # Table of Key Details
 
